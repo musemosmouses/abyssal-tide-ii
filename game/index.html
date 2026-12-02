@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>ABYSSAL TIDE II — 12 dives, 8 sea creatures, 12 relics, 3-phase Kraken</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #020208; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; font-family: monospace; }
+  #wrap { text-align: center; }
+  canvas { width: 960px; height: 640px; max-width: 96vw; max-height: 96vh; image-rendering: auto; background: #062a3f; border: 2px solid #0d4a3a; border-radius: 8px; }
+  #hint { color: #7fe7d2; font-size: 12px; margin-top: 8px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="960" height="640"></canvas>
+  <div id="hint">WASD move &middot; mouse aim &middot; hold click / SPACE fire &middot; SHIFT dash &middot; Q sonar &middot; 1/2/3 relic &middot; P pause &middot; M mute</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
